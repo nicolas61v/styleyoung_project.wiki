@@ -1,5 +1,5 @@
-# 1. LOGO EQUIPO
-
+# 1. Logo Equipo
+[![logo.jpg](https://i.postimg.cc/y8T8jjsN/logo.jpg)](https://postimg.cc/XrpW7wZM)
 # 2. MODELO VERBAL
 # 3. DIAGRAMA DE CLASES
 # 4. DIAGRAMA DE ARQUITECTURA

@@ -1,6 +1,4 @@
-# Funcionalidades Interesantes
-
-## Búsqueda en tiempo real con AJAX
+## 1. Búsqueda en tiempo real con AJAX.
 
 Esta funcionalidad permite a los usuarios buscar productos de manera dinámica mientras escriben en el buscador. El sistema realiza un filtrado en los campos `nombre`, `marca`, `descripción`, `categoría`, `color` y `material`, devolviendo un máximo de 10 resultados en formato JSON. Mejora la experiencia del usuario al ofrecer sugerencias instantáneas sin recargar la página y devuelve datos útiles (id, nombre, marca, precio, categoría, color, stock y URL) para renderizar un listado de resultados en la interfaz.  
 **Archivo:** `tienda/views.py` — **Línea de inicio:** 162
@@ -42,7 +40,7 @@ def busqueda_ajax(request):
     })
 ```
 
-## Top 3 productos más vendidos (Dashboard administrador)
+## 2. Top 3 productos más vendidos (Dashboard administrador).
 
 En el panel de administrador se monta un dashboard con estadísticas clave: totales (productos, pedidos, categorías), productos con stock bajo, ventas del mes y, entre otros, un ranking dinámico de los tres productos más vendidos. Ese top se obtiene a través del método del modelo `Producto.get_top_vendidos(limit=3)`, lo que facilita identificar los productos con mayor rotación para decisiones de inventario y marketing.  
 **Archivo:** `tienda/views.py` — **Línea de inicio:** 207
@@ -96,7 +94,7 @@ def admin_dashboard(request):
     })
 ```
 
-## Reportes y estadísticas avanzadas
+## 3. Reportes y estadísticas avanzadas.
 
 La vista de reportes para administradores ofrece análisis más profundos: permite consultar el top 10 de productos más vendidos, calcular ventas por categoría y ejecutar una acción para actualizar manualmente los contadores de ventas de todos los productos. Estas capacidades facilitan auditorías y reportes periódicos sin tocar la lógica CRUD básica.  
 **Archivo:** `tienda/views.py` — **Línea de inicio:** 291
@@ -129,7 +127,7 @@ def admin_reportes(request):
     })
 ```
 
-## Autenticación diferenciada para administradores
+## 4. Autenticación diferenciada para administradores.
 
 Además del inicio de sesión general, el sistema incluye un login específico para administradores. En esta vista, solo se permite el acceso a los usuarios con permisos de staff (`user.is_staff`). Si un usuario sin esos privilegios intenta iniciar sesión, se bloquea el acceso y se muestra un mensaje de error. Esta diferenciación añade una capa extra de seguridad en el manejo de la plataforma.  
 **Archivo:** `usuarios/views.py` — **Línea de inicio:** 53
